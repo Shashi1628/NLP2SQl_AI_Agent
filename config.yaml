@@ -1,0 +1,16 @@
+model:
+  runtime: ollama
+  name: mistral:7b-instruct
+  host: http://localhost:11434
+  temp_tools: 0.1
+  temp_text: 0.5
+data:
+  backend: duckdb
+  persist_db: true
+  timezone: America/New_York
+  currency: USD
+  pii_masking: last4
+performance:
+  cache_results: true
+  max_rows_returned: 5000
+  sql_timeout_s: 15

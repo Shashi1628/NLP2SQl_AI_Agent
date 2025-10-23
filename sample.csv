@@ -1,0 +1,6 @@
+﻿date,merchant,amount,type
+2024-06-01,Amazon,150.00,debit
+2024-06-02,Starbucks,7.50,debit
+2024-06-03,Netflix,15.00,debit
+2024-06-04,Shell,40.00,debit
+2024-06-05,Whole Foods,60.00,debit

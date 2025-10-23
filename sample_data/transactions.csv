@@ -1,0 +1,43 @@
+date,value_date,posted_at,txn_id,account_id,counterparty,merchant,description,category,subcategory,type,direction,currency,amount,balance_after,channel,mcc,city,state,country,tags
+2024-01-15,2024-01-15,2024-01-15T10:30:00Z,TXN001,ACC001,Amazon.com,Amazon,Amazon Prime Subscription,Entertainment,Subscriptions,subscription,debit,USD,-12.99,2487.01,online,5815,Seattle,WA,USA,recurring
+2024-01-16,2024-01-16,2024-01-16T14:22:00Z,TXN002,ACC001,Starbucks,Starbucks,Coffee Purchase,Food & Dining,Coffee,pos,debit,USD,-5.45,2481.56,card,5814,San Francisco,CA,USA,
+2024-01-17,2024-01-17,2024-01-17T09:15:00Z,TXN003,ACC001,Employer Corp,Employer Corp,Salary Deposit,Income,Salary,deposit,credit,USD,5000.00,7481.56,ach,6011,New York,NY,USA,payroll
+2024-01-18,2024-01-18,2024-01-18T16:45:00Z,TXN004,ACC001,Shell,Shell,Gas Station,Transportation,Gas,pos,debit,USD,-45.20,7436.36,card,5541,Austin,TX,USA,
+2024-01-19,2024-01-19,2024-01-19T12:30:00Z,TXN005,ACC001,Netflix,Netflix,Netflix Subscription,Entertainment,Subscriptions,subscription,debit,USD,-15.99,7420.37,online,5815,Los Gatos,CA,USA,recurring
+2024-01-20,2024-01-20,2024-01-20T08:00:00Z,TXN006,ACC001,Whole Foods,Whole Foods,Grocery Shopping,Food & Dining,Groceries,pos,debit,USD,-127.50,7292.87,card,5411,Austin,TX,USA,
+2024-01-21,2024-01-21,2024-01-21T19:20:00Z,TXN007,ACC001,Uber,Uber,Ride Share,Transportation,Rideshare,pos,debit,USD,-23.75,7269.12,card,4121,San Francisco,CA,USA,
+2024-01-22,2024-01-22,2024-01-22T11:45:00Z,TXN008,ACC001,Apple,Apple,iCloud Storage,Technology,Cloud Services,subscription,debit,USD,-2.99,7266.13,online,5734,Cupertino,CA,USA,recurring
+2024-01-23,2024-01-23,2024-01-23T13:15:00Z,TXN009,ACC001,Target,Target,Household Items,Shopping,General,pos,debit,USD,-89.30,7176.83,card,5310,Austin,TX,USA,
+2024-01-24,2024-01-24,2024-01-24T17:30:00Z,TXN010,ACC001,Restaurant ABC,Restaurant ABC,Dinner Out,Food & Dining,Restaurants,pos,debit,USD,-67.80,7109.03,card,5812,Austin,TX,USA,
+2024-01-25,2024-01-25,2024-01-25T10:00:00Z,TXN011,ACC001,Spotify,Spotify,Music Subscription,Entertainment,Subscriptions,subscription,debit,USD,-9.99,7099.04,online,5815,Stockholm,Stockholm,Sweden,recurring
+2024-01-26,2024-01-26,2024-01-26T15:45:00Z,TXN012,ACC001,Chevron,Chevron,Gas Station,Transportation,Gas,pos,debit,USD,-38.90,7060.14,card,5541,San Francisco,CA,USA,
+2024-01-27,2024-01-27,2024-01-27T12:00:00Z,TXN013,ACC001,Costco,Costco,Bulk Groceries,Food & Dining,Groceries,pos,debit,USD,-156.75,6903.39,card,5411,Austin,TX,USA,
+2024-01-28,2024-01-28,2024-01-28T20:15:00Z,TXN014,ACC001,Lyft,Lyft,Ride Share,Transportation,Rideshare,pos,debit,USD,-18.50,6884.89,card,4121,San Francisco,CA,USA,
+2024-01-29,2024-01-29,2024-01-29T09:30:00Z,TXN015,ACC001,Microsoft,Microsoft,Office 365,Technology,Software,subscription,debit,USD,-6.99,6877.90,online,5734,Redmond,WA,USA,recurring
+2024-01-30,2024-01-30,2024-01-30T14:20:00Z,TXN016,ACC001,Home Depot,Home Depot,Home Improvement,Shopping,Home & Garden,pos,debit,USD,-234.60,6643.30,card,5200,Austin,TX,USA,
+2024-01-31,2024-01-31,2024-01-31T11:00:00Z,TXN017,ACC001,Interest Bank,Interest Bank,Interest Payment,Income,Interest,deposit,credit,USD,12.45,6655.75,ach,6011,New York,NY,USA,
+2024-02-01,2024-02-01,2024-02-01T08:00:00Z,TXN018,ACC001,Amazon.com,Amazon,Amazon Prime Subscription,Entertainment,Subscriptions,subscription,debit,USD,-12.99,6642.76,online,5815,Seattle,WA,USA,recurring
+2024-02-02,2024-02-02,2024-02-02T16:30:00Z,TXN019,ACC001,Starbucks,Starbucks,Coffee Purchase,Food & Dining,Coffee,pos,debit,USD,-4.85,6637.91,card,5814,San Francisco,CA,USA,
+2024-02-03,2024-02-03,2024-02-03T10:15:00Z,TXN020,ACC001,Shell,Shell,Gas Station,Transportation,Gas,pos,debit,USD,-42.30,6595.61,card,5541,Austin,TX,USA,
+2024-02-04,2024-02-04,2024-02-04T13:45:00Z,TXN021,ACC001,Netflix,Netflix,Netflix Subscription,Entertainment,Subscriptions,subscription,debit,USD,-15.99,6579.62,online,5815,Los Gatos,CA,USA,recurring
+2024-02-05,2024-02-05,2024-02-05T12:00:00Z,TXN022,ACC001,Whole Foods,Whole Foods,Grocery Shopping,Food & Dining,Groceries,pos,debit,USD,-134.20,6445.42,card,5411,Austin,TX,USA,
+2024-02-06,2024-02-06,2024-02-06T18:30:00Z,TXN023,ACC001,Uber,Uber,Ride Share,Transportation,Rideshare,pos,debit,USD,-25.40,6420.02,card,4121,San Francisco,CA,USA,
+2024-02-07,2024-02-07,2024-02-07T09:00:00Z,TXN024,ACC001,Apple,Apple,iCloud Storage,Technology,Cloud Services,subscription,debit,USD,-2.99,6417.03,online,5734,Cupertino,CA,USA,recurring
+2024-02-08,2024-02-08,2024-02-08T15:20:00Z,TXN025,ACC001,Target,Target,Household Items,Shopping,General,pos,debit,USD,-76.85,6340.18,card,5310,Austin,TX,USA,
+2024-02-09,2024-02-09,2024-02-09T19:45:00Z,TXN026,ACC001,Restaurant XYZ,Restaurant XYZ,Dinner Out,Food & Dining,Restaurants,pos,debit,USD,-89.50,6250.68,card,5812,Austin,TX,USA,
+2024-02-10,2024-02-10,2024-02-10T11:30:00Z,TXN027,ACC001,Spotify,Spotify,Music Subscription,Entertainment,Subscriptions,subscription,debit,USD,-9.99,6240.69,online,5815,Stockholm,Stockholm,Sweden,recurring
+2024-02-11,2024-02-11,2024-02-11T14:15:00Z,TXN028,ACC001,Chevron,Chevron,Gas Station,Transportation,Gas,pos,debit,USD,-41.20,6199.49,card,5541,San Francisco,CA,USA,
+2024-02-12,2024-02-12,2024-02-12T10:30:00Z,TXN029,ACC001,Costco,Costco,Bulk Groceries,Food & Dining,Groceries,pos,debit,USD,-178.90,6020.59,card,5411,Austin,TX,USA,
+2024-02-13,2024-02-13,2024-02-13T17:00:00Z,TXN030,ACC001,Lyft,Lyft,Ride Share,Transportation,Rideshare,pos,debit,USD,-21.75,5998.84,card,4121,San Francisco,CA,USA,
+2024-02-14,2024-02-14,2024-02-14T08:45:00Z,TXN031,ACC001,Microsoft,Microsoft,Office 365,Technology,Software,subscription,debit,USD,-6.99,5991.85,online,5734,Redmond,WA,USA,recurring
+2024-02-15,2024-02-15,2024-02-15T16:20:00Z,TXN032,ACC001,Home Depot,Home Depot,Home Improvement,Shopping,Home & Garden,pos,debit,USD,-198.40,5793.45,card,5200,Austin,TX,USA,
+2024-02-16,2024-02-16,2024-02-16T12:00:00Z,TXN033,ACC001,Interest Bank,Interest Bank,Interest Payment,Income,Interest,deposit,credit,USD,11.80,5805.25,ach,6011,New York,NY,USA,
+2024-02-17,2024-02-17,2024-02-17T13:30:00Z,TXN034,ACC001,Amazon.com,Amazon,Amazon Prime Subscription,Entertainment,Subscriptions,subscription,debit,USD,-12.99,5792.26,online,5815,Seattle,WA,USA,recurring
+2024-02-18,2024-02-18,2024-02-18T07:45:00Z,TXN035,ACC001,Starbucks,Starbucks,Coffee Purchase,Food & Dining,Coffee,pos,debit,USD,-5.20,5787.06,card,5814,San Francisco,CA,USA,
+2024-02-19,2024-02-19,2024-02-19T15:10:00Z,TXN036,ACC001,Shell,Shell,Gas Station,Transportation,Gas,pos,debit,USD,-39.80,5747.26,card,5541,Austin,TX,USA,
+2024-02-20,2024-02-20,2024-02-20T11:00:00Z,TXN037,ACC001,Netflix,Netflix,Netflix Subscription,Entertainment,Subscriptions,subscription,debit,USD,-15.99,5731.27,online,5815,Los Gatos,CA,USA,recurring
+2024-02-21,2024-02-21,2024-02-21T14:45:00Z,TXN038,ACC001,Whole Foods,Whole Foods,Grocery Shopping,Food & Dining,Groceries,pos,debit,USD,-142.30,5588.97,card,5411,Austin,TX,USA,
+2024-02-22,2024-02-22,2024-02-22T20:00:00Z,TXN039,ACC001,Uber,Uber,Ride Share,Transportation,Rideshare,pos,debit,USD,-27.60,5561.37,card,4121,San Francisco,CA,USA,
+2024-02-23,2024-02-23,2024-02-23T09:30:00Z,TXN040,ACC001,Apple,Apple,iCloud Storage,Technology,Cloud Services,subscription,debit,USD,-2.99,5558.38,online,5734,Cupertino,CA,USA,recurring
+
+
