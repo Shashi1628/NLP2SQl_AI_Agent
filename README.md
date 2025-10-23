@@ -7,36 +7,35 @@ The Financial AI Agent is a local-first AI chatbot for financial data analysis. 
 
 ## Project Architecture
 
-High-Level Structure
+
+### High-Level Structure
 Financial AI Agent
 |
 ├─ Frontend (React + Vite + TailwindCSS + shadcn/ui)
 │  ├─ components/
-│  │  ├─ ui/  (Base UI elements)
-│  │  ├─ AnswerPanel  (Query responses)
-│  │  ├─ ChartPanel   (Charts and graphs)
-│  │  ├─ SQLPanel     (Generated SQL queries)
-│  │  └─ SourcesPanel (Data sources)
-│  ├─ pages/  (Main views)
-│  ├─ lib/    (API clients and utilities)
-│  ├─ hooks/  (Custom React hooks)
-│  └─ App.tsx (Root component)
+│  │  ├─ ui/            (Base UI elements)
+│  │  ├─ AnswerPanel    (Query responses)
+│  │  ├─ ChartPanel     (Charts and graphs)
+│  │  ├─ SQLPanel       (Generated SQL queries)
+│  │  └─ SourcesPanel   (Data sources)
+│  ├─ pages/            (Main views)
+│  ├─ lib/              (API clients and utilities)
+│  ├─ hooks/            (Custom React hooks)
+│  └─ App.tsx           (Root component)
 |
 ├─ Backend (FastAPI + DuckDB + Ollama)
-│  ├─ api/ (REST API endpoints)
+│  ├─ api/              (REST API endpoints)
 │  ├─ services/
 │  │  ├─ agent.py       (Planner → Executor → Verifier loop)
 │  │  ├─ data_engine.py (CSV → Arrow → DuckDB pipeline)
 │  │  ├─ nlp.py         (English → SQL translation)
 │  │  └─ charts.py      (Chart generation)
-│  └─ data/ (Local storage)
+│  └─ data/             (Local storage)
 |
 └─ Infrastructure
    ├─ docker-compose.yml (Orchestration)
    ├─ config.yaml        (Model + database config)
    └─ Makefile           (Setup, linting, automation)
-
----
 
 ## Tech Stack
 
